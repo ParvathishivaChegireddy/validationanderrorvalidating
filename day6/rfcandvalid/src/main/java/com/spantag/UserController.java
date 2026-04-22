@@ -13,7 +13,6 @@ import org.springframework.web.bind.annotation.RestController;
 
 import jakarta.validation.Valid;
 
-	// Controller + Exception Handling in one file
 @RestController
 public class UserController {
 	    
@@ -22,7 +21,6 @@ public class UserController {
 	        return ResponseEntity.ok("User created successfully");
 	    }
 
-	    // Exception Handler (RFC 7807 style)
 	    @ExceptionHandler(MethodArgumentNotValidException.class)
 	    public ResponseEntity<Map<String, Object>> handleValidation(MethodArgumentNotValidException ex) {
 
